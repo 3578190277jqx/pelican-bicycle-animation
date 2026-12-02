@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900" role="img" aria-labelledby="title description">
+  <title id="title">Pelican on a bicycle</title>
+  <desc id="description">A cheerful white pelican with a long golden bill, orange webbed feet, and a coral scarf rides a teal bicycle in the sunshine.</desc>
+  <defs>
+    <g id="wheel" fill="none">
+      <circle r="124" fill="#fffaf0" stroke="#243e48" stroke-width="15"/>
+      <circle r="111" stroke="#d5ded7" stroke-width="3"/>
+      <g stroke="#a1b6b6" stroke-width="2.5">
+        <path d="M-108 0H108 M0-108V108 M-76-76 76 76 M-76 76 76-76 M-100-41 100 41 M-100 41 100-41 M-41-100 41 100 M-41 100 41-100"/>
+      </g>
+      <circle r="12" fill="#f5c775" stroke="#243e48" stroke-width="5"/>
+    </g>
+  </defs>
+
+  <!-- A little patch of sunshine. -->
+  <rect width="900" height="900" rx="44" fill="#fff8e9"/>
+  <circle cx="454" cy="418" r="318" fill="#e2eee7"/>
+  <circle cx="711" cy="190" r="49" fill="#f5ca73"/>
+  <g fill="none" stroke="#fff8e9" stroke-width="12" stroke-linecap="round">
+    <path d="M179 259h83 M192 282h42 M653 391h83"/>
+  </g>
+  <g fill="none" stroke="#99b8b0" stroke-width="4" stroke-linecap="round">
+    <path d="M299 176q13-16 26 0 13-16 26 0 M194 335h40 M178 356h40"/>
+  </g>
+  <ellipse cx="463" cy="786" rx="319" ry="17" fill="#dce4d8"/>
+  <path d="M145 786H785" fill="none" stroke="#b5c5b7" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Wheels and the far pedal. -->
+  <use href="#wheel" x="275" y="645"/>
+  <use href="#wheel" x="665" y="645"/>
+  <g stroke="#243e48" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M450 643 403 598" fill="none" stroke-width="9"/>
+    <path d="M381 600h43" fill="none" stroke-width="11"/>
+
+    <!-- The far leg bends onto the raised pedal. -->
+    <path d="M356 469 376 522 406 568 398 586" fill="none" stroke-width="18"/>
+    <path d="M356 469 376 522 406 568 398 586" fill="none" stroke="#edaa51" stroke-width="10"/>
+    <path d="M399 576q16 5 24 21h-42l7-20Z" fill="#e8a047" stroke-width="5"/>
+
+    <!-- A classic diamond bicycle frame. -->
+    <g fill="none">
+      <path d="M275 645 365 465 450 643 275 645 M365 465 600 467 450 643 M592 444 665 645" stroke-width="18"/>
+      <path d="M275 645 365 465 450 643 275 645 M365 465 600 467 450 643 M592 444 665 645" stroke="#389b96" stroke-width="10"/>
+      <path d="M374 484 359 445 M592 444 581 410q-4-18 15-18h24" stroke-width="9"/>
+      <path d="M611 392h26" stroke="#ba7655" stroke-width="13"/>
+      <path d="M608 397q30 27 21 73" stroke-width="3"/>
+    </g>
+    <path d="M326 440q28-9 66 0l8 10q-39 13-79 1Z" fill="#ba7655" stroke-width="6"/>
+    <path d="M275 645h0 M665 645h0" fill="none" stroke-width="11"/>
+    <circle cx="450" cy="643" r="29" fill="#f3ead7" stroke-width="6"/>
+    <circle cx="450" cy="643" r="18" fill="#d4dfd7" stroke-width="3"/>
+    <path d="M450 643 488 685" fill="none" stroke-width="9"/>
+    <path d="M468 695h49" fill="none" stroke-width="11"/>
+
+    <!-- The near leg and its unmistakable webbed foot. -->
+    <path d="M422 468 456 526 445 579 478 673" fill="none" stroke-width="20"/>
+    <path d="M422 468 456 526 445 579 478 673" fill="none" stroke="#f3b757" stroke-width="12"/>
+    <path d="M469 667q12-6 21 6l30 13-13 5-13-4-12 5-19-12Z" fill="#f3b757" stroke-width="5"/>
+    <path d="m485 674 9 13 m-20-11 8 13" fill="none" stroke="#be7a39" stroke-width="2.5"/>
+
+    <!-- Tail, body, long neck and head, all editable vector paths. -->
+    <path d="m300 402-78-43 14 49-27-8q29 55 90 54Z" fill="#fdfcf4" stroke-width="6"/>
+    <path d="m237 391 50 42 m-54-17 49 23" fill="none" stroke="#c5d7d2" stroke-width="4"/>
+    <path d="M283 373q62-50 128-15 34 19 57-2 15-21 11-76-5-53 28-76 27-21 59-8 39 13 38 48-1 31-44 45-9 24-5 58 7 58-30 95-44 49-122 42-76-5-106-44-27-35-14-67Z" fill="#fffef7" stroke-width="7"/>
+    <path d="M302 442q55 31 112 23 70-9 105-63-14 65-91 78-76 12-126-38Z" fill="#e0e9df" stroke="none"/>
+    <path d="M496 285q-3 57 2 76" fill="none" stroke="#d4e1d8" stroke-width="9"/>
+
+    <!-- A scarf caught in the breeze. -->
+    <path d="M489 318q-37-23-81-16l13 17-25 13q54 13 95 3Z" fill="#df7865" stroke-width="5"/>
+    <path d="M476 314q35 15 78 6l3 20q-39 12-80-5Z" fill="#ef8d74" stroke-width="5"/>
+    <path d="m491 320-1 16 m15-12-1 15" fill="none" stroke="#f8b296" stroke-width="3"/>
+
+    <!-- One wing reaches the handlebar; the other feathers tuck back. -->
+    <path d="M423 367q29-16 55 9l62 35 62-9q13-2 13 8 1 8-13 10l-67 12q-12 2-23-5l-55-28" fill="#fffef7" stroke-width="6"/>
+    <path d="m596 410 10 1" fill="none" stroke="#a5beb7" stroke-width="3"/>
+    <path d="M306 376q43-24 87 1 36 23 17 49-20 24-68 14l13-12q-25 2-34-9l14-7q-23-7-29-36Z" fill="#ecf0e5" stroke-width="5"/>
+    <path d="M328 378q35-5 57 19" fill="none" stroke="#c0d3cb" stroke-width="5"/>
+
+    <!-- The deep pouch and extra-long upper bill define the pelican. -->
+    <path d="M582 262 793 259q-21 50-73 74-36 17-65 7-48-14-73-78Z" fill="#f1b953" stroke-width="6"/>
+    <path d="M608 280q31 48 69 49 41 4 78-38-24 45-65 48-51 6-82-59Z" fill="#eaa149" stroke="none"/>
+    <path d="M582 242q96-10 217 10 11 2 7 9-3 6-17 7l-204 2q-7-13-3-28Z" fill="#ffd075" stroke-width="6"/>
+    <path d="m602 251 161 7" fill="none" stroke="#ffdfa0" stroke-width="4"/>
+    <path d="M584 245q-9 11 0 25" fill="none" stroke-width="4"/>
+
+    <!-- A bright eye and a windswept crest. -->
+    <path d="m516 205-10-16 22 8-4-17 23 14" fill="#fffef7" stroke-width="5"/>
+    <circle cx="557" cy="233" r="13" fill="#f3c66f" stroke="none"/>
+    <circle cx="560" cy="233" r="6.5" fill="#243e48" stroke="none"/>
+    <circle cx="562" cy="230" r="2.2" fill="#fff" stroke="none"/>
+    <path d="M546 213q11-6 20 0" fill="none" stroke-width="3.5"/>
+  </g>
+
+  <!-- Small road-side flowers. -->
+  <g stroke="#7d9f8c" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M116 786v-27m0 14-10-7 m686 20v-35m0 24 10-8"/>
+  </g>
+  <g fill="#ef9478">
+    <circle cx="116" cy="754" r="7"/>
+    <circle cx="802" cy="746" r="7"/>
+  </g>
+  <g fill="#f6ce7e">
+    <circle cx="116" cy="754" r="3"/>
+    <circle cx="802" cy="746" r="3"/>
+  </g>
+</svg>
